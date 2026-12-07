@@ -1,0 +1,24 @@
+bin/
+obj/
+.vs/
+.cli/
+*.user
+*.suo
+__pycache__/
+.env
+.env.*
+!.env.example
+
+.agents/
+.claude/
+.codex/
+.cursor/
+.cursorignore
+.cursorrules
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.github/copilot-instructions.md
+
+/Lavanderia - Codigo fuente.docx
+/Proyecto-Lavanderia_HazielFlete.rar
